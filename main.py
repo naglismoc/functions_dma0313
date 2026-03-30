@@ -80,4 +80,4 @@ print(rnd_txt)
 
 print("labas rytas! dirbam!")
 print('padarem, valio')
-print('ka tu')
+print('ka tu?')
