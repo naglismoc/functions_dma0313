@@ -79,3 +79,4 @@ rnd_txt = generate_rnd_str(10)
 print(rnd_txt)
 
 print("labas rytas! dirbam!")
+print('valio')
