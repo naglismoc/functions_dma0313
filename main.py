@@ -1,3 +1,6 @@
+'''
+failo aprasas
+'''
 import random
 
 from helper_functions import make_initials_v2
@@ -64,7 +67,6 @@ print_info()
 print_info('Naglis',1990)
 print_info(name='Naglis',birth_year=1990)
 print("labas","labas","labas","labas","labas","labas",sep=" =) ",end="???\n")
-print("qqqqqqqqqqqqqqqqqqqqqqqqq\nqqqqqqqqqqqqq")
 
 def generate_rnd_str(length):
   symbols = "ABCDEFGHIJKLMNOPQRSTUVWXYZ12345678901234567890"
