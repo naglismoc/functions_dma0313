@@ -81,3 +81,5 @@ print(rnd_txt)
 print("labas rytas! dirbam!")
 print('padarem, valio')
 print('ka tu')
+for i in range(40):
+    pass
